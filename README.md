@@ -6,6 +6,7 @@
 
 <a href="https://github.com/yahiaomarab"><img alt="followers" src="https://img.shields.io/github/followers/yahiaomarab?logo=github&label=followers&labelColor=2b3137&color=00d4aa&style=flat" /></a>
 <a href="https://pub.dev/packages/flutter_clean_structure"><img alt="pub.dev" src="https://img.shields.io/pub/v/flutter_clean_structure?logo=dart&label=pub.dev&labelColor=2b3137&color=00d4aa&style=flat" /></a>
+<a href="https://www.linkedin.com/in/yahia-omar-019b70238/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Yahia%20Omar-00d4aa?logo=linkedin&logoColor=white&labelColor=2b3137&style=flat" /></a>
 <a href="mailto:yahiaomar746@gmail.com"><img alt="email" src="https://img.shields.io/badge/email-yahiaomar746%40gmail.com-00d4aa?logo=gmail&logoColor=white&labelColor=2b3137&style=flat" /></a>
 
 </div>
