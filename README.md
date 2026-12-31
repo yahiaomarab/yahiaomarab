@@ -6,7 +6,6 @@
 
 <a href="https://github.com/yahiaomarab"><img alt="followers" src="https://img.shields.io/github/followers/yahiaomarab?logo=github&label=followers&labelColor=2b3137&color=00d4aa&style=flat" /></a>
 <a href="https://pub.dev/packages/flutter_clean_structure"><img alt="pub.dev" src="https://img.shields.io/pub/v/flutter_clean_structure?logo=dart&label=pub.dev&labelColor=2b3137&color=00d4aa&style=flat" /></a>
-<a href="https://www.linkedin.com/in/yahia-omar-169830284/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Yahia%20Omar-00d4aa?logo=linkedin&logoColor=white&labelColor=2b3137&style=flat" /></a>
 <a href="mailto:yahiaomar746@gmail.com"><img alt="email" src="https://img.shields.io/badge/email-yahiaomar746%40gmail.com-00d4aa?logo=gmail&logoColor=white&labelColor=2b3137&style=flat" /></a>
 
 </div>
@@ -38,10 +37,10 @@ I'm a software engineer who builds cross-platform mobile apps with **Flutter** a
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📍 Qurbna | قربنا</h4>
+      <h4>📍 Ya Hala | يا هلا</h4>
       Loyalty SaaS for restaurants &amp; cafes in the UAE, built end to end and launch-ready: a bilingual (AR/EN, RTL) Flutter app to discover and follow brands, nearby-branch alerts, per-brand loyalty points via rotating QR, FastAPI + PostgreSQL API, Next.js client/admin dashboards, and Stripe subscriptions.
       <br /><br />
-      <a href="https://github.com/yahiaomarab/qurbna">GitHub</a> (private, launching soon)
+      <a href="https://github.com/yahiaomarab/yahala">GitHub</a> (private, launching soon)
     </td>
     <td width="50%" valign="top">
       <h4>📦 flutter_clean_structure</h4>
